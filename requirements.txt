@@ -1,0 +1,9 @@
+# Graphical user interface
+PySide6==6.12.0
+PySide6_WebEngine==6.12.0.140
+
+# Music theory and MusicXML processing
+music21==10.5.2
+
+# Sheet music engraving
+verovio==6.4.1
